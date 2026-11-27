@@ -1,0 +1,4 @@
+# outputs of evaluator/run_evaluation.py
+eval_predictions/
+eval_score.json
+__pycache__/
